@@ -1,4 +1,4 @@
-# Discord Weather and AI Assistant Bot
+# Discord Bot with an AI Assistant
 
 A Discord bot that provides weather information using AccuWeather API and answers questions using OpenAI's GPT model.
 
